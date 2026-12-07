@@ -1,0 +1,20 @@
+[
+  { "code": "BK", "name": "Bea Keluar", "isActive": true },
+  { "code": "BM", "name": "Bea Masuk", "isActive": true },
+  { "code": "BMAD", "name": "Bea Masuk Anti Dumping", "isActive": true },
+  { "code": "BMI", "name": "Bea Masuk Imbalan", "isActive": true },
+  { "code": "BMKITE", "name": "Bea Masuk KITE", "isActive": true },
+  { "code": "BMP", "name": "Bea Masuk Pembalasan", "isActive": true },
+  { "code": "BMTP", "name": "Bea Masuk Tindakan Pengamanan", "isActive": true },
+  { "code": "CEA", "name": "Cukai Etil Alkohol", "isActive": true },
+  { "code": "CMEA", "name": "Cukai Minuman Mengandung Etil Alkohol", "isActive": true },
+  { "code": "CTEM", "name": "Cukai Tembakau", "isActive": true },
+  { "code": "DENDA", "name": "Denda Administrasi Pabean", "isActive": true },
+  { "code": "DS", "name": "Dana Sawit", "isActive": true },
+  { "code": "PNBP", "name": "Penerimaan Negara Bukan Pajak", "isActive": true },
+  { "code": "PPH", "name": "PPh Impor", "isActive": true },
+  { "code": "PPHEKSPOR", "name": "PPh Ekspor", "isActive": true },
+  { "code": "PPN", "name": "PPN Impor", "isActive": true },
+  { "code": "PPNBM", "name": "PPnBM Impor", "isActive": true },
+  { "code": "PPNLOKAL", "name": "PPN Dalam Negeri / Hasil Tembakau", "isActive": true }
+]
