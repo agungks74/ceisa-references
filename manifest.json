@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-23.1",
+  "version": "2026-12-07.1",
   "files": {
     "dokumen": "dokumen.json",
     "cara-bayar": "cara-bayar.json",
@@ -15,6 +15,7 @@
     "jenis-kontainer": "jenis-kontainer.json",
     "jenis-pengangkutan": "jenis-pengangkutan.json",
     "jenis-prosedur": "jenis-prosedur.json",
+    "jenis-tarif": "jenis-tarif.json",
     "jenis-tpb": "jenis-tpb.json",
     "kantor": "kantor.json",
     "kategori-barang": "kategori-barang.json",
