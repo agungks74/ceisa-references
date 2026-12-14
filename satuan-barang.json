@@ -7335,6 +7335,11 @@
     "isActive": true
   },
   {
+    "code": "TNE",
+    "name": "Metric ton (1000 kg)",
+    "isActive": true
+  },
+  {
     "code": "TOP",
     "name": "Tonga Pa'anga",
     "isActive": true
