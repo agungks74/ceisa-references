@@ -13,11 +13,13 @@ Runtime master data for the ANC frontend.
 
 `hs-code.json` contains all 11,552 eight-digit codes from the `HS_Master` sheet of `HS_Code_BTKI_2022.xlsx`. Codes remain strings, including their leading zeros.
 
-Fields preserve the source data: `code`, `name` (original Indonesian description), `descriptionEn`, `contextId`, `contextEn`, `formattedCode`, `chapter`, `heading`, `subheading`, `importDutyText`, `sourcePage`, `reviewNote`, `sequence`, and `isActive`.
+Fields preserve the source data: `code`, `name` (original Indonesian description), `descriptionEn`, `contextId`, `contextEn`, `formattedCode`, `chapter`, `heading`, `subheading`, `importDutyText`, `sourcePage`, `reviewNote`, `sequence`, and `isActive`. Where available, `unit`, `bmRateText`, `ppnRateText`, and `pphRateText` hold supplementary values from the user-supplied BC 4.0 workbook, matched by HS code. Rates are stored as text.
 
 For search and display, use `contextId` alongside `code`: many original descriptions are only "Lain-lain" or "Bibit" and require their parent context.
 
 Source: the supplied workbook's extraction of PMK 26/PMK.010/2022, Lampiran III, PDF pages 230–673. The workbook reports OCR spelling errors and unresolved tariff reviews. Duty values are preserved as text without interpretation. `isActive: true` means enabled in this dataset, not verification of current regulatory validity. Subsequent regulatory amendments are not included.
+
+The supplementary workbook data was merged only for HS codes present in the master. The existing `importDutyText` from BTKI 2022 was preserved. Workbook BM values that agreed across matching rows are stored in `bmRateText`; code `83021000` is omitted from that field because the workbook lists conflicting BM values (15% and 5%). The workbook does not state an effective date for these supplementary rates. Rows without an HS code could not be matched and were not added.
 
 ## Publishing with GitHub Pages
 
